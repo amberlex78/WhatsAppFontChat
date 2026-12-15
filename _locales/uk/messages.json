@@ -1,4 +1,10 @@
 {
+  "extension_name": {
+    "message": "Розмір шрифту повідомлень у WhatsApp Web"
+  },
+  "extension_description": {
+    "message": "Налаштовує розмір тексту повідомлень у WhatsApp Web."
+  },
   "title": {
     "message": "Текст повідомлень WhatsApp"
   },

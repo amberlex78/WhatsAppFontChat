@@ -1,4 +1,10 @@
 {
+  "extension_name": {
+    "message": "WhatsApp Web Message Font Size"
+  },
+  "extension_description": {
+    "message": "Adjusts message text size in WhatsApp Web only."
+  },
   "title": {
     "message": "WhatsApp Message Text"
   },

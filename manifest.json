@@ -1,9 +1,9 @@
 {
   "manifest_version": 3,
   "default_locale": "en",
-  "name": "WhatsApp Web Message Font Size",
+  "name": "__MSG_extension_name__",
   "version": "1.0.0",
-  "description": "Adjusts message text size in WhatsApp Web only.",
+  "description": "__MSG_extension_description__",
   "content_scripts": [
     {
       "matches": [
