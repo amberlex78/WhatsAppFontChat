@@ -10,7 +10,19 @@
       ],
       "css": [
         "content.css"
-      ]
+      ],
+      "js": [
+        "font-settings.js",
+        "content.js"
+      ],
+      "run_at": "document_start"
     }
-  ]
+  ],
+  "permissions": [
+    "storage"
+  ],
+  "action": {
+    "default_title": "WhatsApp Message Text",
+    "default_popup": "popup.html"
+  }
 }

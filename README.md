@@ -14,19 +14,13 @@ I built this because I wanted larger text in my chats. I expected to find a mess
 
 ## Customize the message text
 
-Edit the values in [content.css](content.css). For example, use these values for larger, semibold text.
-
-```css
-font-size: 18px !important;
-font-weight: 600 !important;
-line-height: 1.45 !important;
-```
-
-Click **Reload** on the extension card in `chrome://extensions`, then refresh WhatsApp Web. Font size, weight, and line height are configured in the stylesheet.
+1. Click the extension in Chrome's toolbar or open it from the **Extensions** menu.
+2. Set the font size in pixels, font weight, and line height.
+3. Click **Save settings**. Open WhatsApp Web chats update immediately, and the settings are kept in this Chrome profile.
 
 ## How it works
 
-Chrome loads one CSS file on `web.whatsapp.com`. The extension uses no JavaScript, requests no additional permissions, and sends no data. The stylesheet applies automatically as messages appear. If a WhatsApp Web update changes the message markup, the selectors in [content.css](content.css) may need updating.
+Chrome applies the stylesheet on `web.whatsapp.com`. The extension uses Chrome's local storage permission to save your preferences. It sends no data. If a WhatsApp Web update changes the message markup, the selectors in [content.css](content.css) may need updating.
 
 To run the local check, open [tests/message-font.html](tests/message-font.html) in Chrome. The page checks message text, a photo caption, dynamically added messages, and the surrounding interface. It displays **PASS** when the checks succeed.
 

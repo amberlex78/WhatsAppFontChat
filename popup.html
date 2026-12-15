@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>WhatsApp Message Text</title>
+    <link rel="stylesheet" href="popup.css">
+    <script defer src="font-settings.js"></script>
+    <script defer src="popup.js"></script>
+</head>
+<body>
+    <h1>Message text</h1>
+    <form>
+        <fieldset disabled>
+            <label for="font-size">Font size (px)</label>
+            <input id="font-size" type="number" required min="8" max="48" step="1">
+
+            <label for="font-weight">Font weight</label>
+            <select id="font-weight">
+                <option value="100">Thin (100)</option>
+                <option value="200">Extra light (200)</option>
+                <option value="300">Light (300)</option>
+                <option value="400">Regular (400)</option>
+                <option value="500">Medium (500)</option>
+                <option value="600">Semibold (600)</option>
+                <option value="700">Bold (700)</option>
+                <option value="800">Extra bold (800)</option>
+                <option value="900">Black (900)</option>
+            </select>
+
+            <label for="line-height">Line height</label>
+            <input id="line-height" type="number" required min="1" max="3" step="0.01">
+
+            <button type="submit">Save settings</button>
+        </fieldset>
+        <p id="status" role="status"></p>
+    </form>
+</body>
+</html>

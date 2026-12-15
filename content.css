@@ -8,7 +8,7 @@
     [data-testid~="document-caption"],
     [data-testid~="album-caption"]
   ) {
-    font-size: 16px !important;
-    font-weight: 500 !important;
-    line-height: 1.45 !important;
+    font-size: var(--wa-message-font-size, 16px) !important;
+    font-weight: var(--wa-message-font-weight, 500) !important;
+    line-height: var(--wa-message-line-height, 1.45) !important;
 }
