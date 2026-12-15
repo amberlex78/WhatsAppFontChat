@@ -25,6 +25,7 @@
 }
 
 body {
+    zoom: 0.85;
     box-sizing: border-box;
     width: 400px;
     margin: 0;
