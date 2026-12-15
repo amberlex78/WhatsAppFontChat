@@ -1,0 +1,56 @@
+{
+  "title": {
+    "message": "WhatsApp Message Text"
+  },
+  "heading": {
+    "message": "Message text"
+  },
+  "font_size": {
+    "message": "Font size (px)"
+  },
+  "font_weight": {
+    "message": "Font weight"
+  },
+  "line_height": {
+    "message": "Line height"
+  },
+  "save": {
+    "message": "Save settings"
+  },
+  "saved": {
+    "message": "Settings saved."
+  },
+  "load_error": {
+    "message": "Could not load settings. Reopen the popup to try again."
+  },
+  "save_error": {
+    "message": "Could not save settings. Try again."
+  },
+  "weight_100": {
+    "message": "Thin (100)"
+  },
+  "weight_200": {
+    "message": "Extra light (200)"
+  },
+  "weight_300": {
+    "message": "Light (300)"
+  },
+  "weight_400": {
+    "message": "Regular (400)"
+  },
+  "weight_500": {
+    "message": "Medium (500)"
+  },
+  "weight_600": {
+    "message": "Semibold (600)"
+  },
+  "weight_700": {
+    "message": "Bold (700)"
+  },
+  "weight_800": {
+    "message": "Extra bold (800)"
+  },
+  "weight_900": {
+    "message": "Black (900)"
+  }
+}

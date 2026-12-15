@@ -3,35 +3,35 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>WhatsApp Message Text</title>
+    <title data-message="title"></title>
     <link rel="stylesheet" href="popup.css">
     <script defer src="../shared/font-settings.js"></script>
     <script defer src="popup.js"></script>
 </head>
 <body>
-    <h1>Message text</h1>
+    <h1 data-message="heading"></h1>
     <form>
         <fieldset disabled>
-            <label for="font-size">Font size (px)</label>
+            <label for="font-size" data-message="font_size"></label>
             <select id="font-size"></select>
 
-            <label for="font-weight">Font weight</label>
+            <label for="font-weight" data-message="font_weight"></label>
             <select id="font-weight">
-                <option value="100">Thin (100)</option>
-                <option value="200">Extra light (200)</option>
-                <option value="300">Light (300)</option>
-                <option value="400">Regular (400)</option>
-                <option value="500">Medium (500)</option>
-                <option value="600">Semibold (600)</option>
-                <option value="700">Bold (700)</option>
-                <option value="800">Extra bold (800)</option>
-                <option value="900">Black (900)</option>
+                <option value="100" data-message="weight_100"></option>
+                <option value="200" data-message="weight_200"></option>
+                <option value="300" data-message="weight_300"></option>
+                <option value="400" data-message="weight_400"></option>
+                <option value="500" data-message="weight_500"></option>
+                <option value="600" data-message="weight_600"></option>
+                <option value="700" data-message="weight_700"></option>
+                <option value="800" data-message="weight_800"></option>
+                <option value="900" data-message="weight_900"></option>
             </select>
 
-            <label for="line-height">Line height</label>
+            <label for="line-height" data-message="line_height"></label>
             <select id="line-height"></select>
 
-            <button type="submit">Save settings</button>
+            <button type="submit" data-message="save"></button>
         </fieldset>
         <p id="status" role="status"></p>
     </form>

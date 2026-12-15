@@ -1,3 +1,9 @@
+document.documentElement.lang = chrome.i18n.getUILanguage().split('-')[0] === 'uk' ? 'uk' : 'en';
+
+for (const element of document.querySelectorAll('[data-message]')) {
+    element.textContent = chrome.i18n.getMessage(element.dataset.message);
+}
+
 const form = document.querySelector('form');
 const fields = form.querySelector('fieldset');
 const sizeInput = document.querySelector('#font-size');
@@ -21,7 +27,7 @@ async function loadSettings() {
         lineHeightInput.value = settings.lineHeight;
         fields.disabled = false;
     } catch {
-        statusMessage.textContent = 'Could not load settings. Reopen the popup to try again.';
+        statusMessage.textContent = chrome.i18n.getMessage('load_error');
     }
 }
 
@@ -41,9 +47,9 @@ form.addEventListener('submit', async (event) => {
     statusMessage.textContent = '';
     try {
         await chrome.storage.local.set({ [fontSettingsKey]: settings });
-        statusMessage.textContent = 'Settings saved.';
+        statusMessage.textContent = chrome.i18n.getMessage('saved');
     } catch {
-        statusMessage.textContent = 'Could not save settings. Try again.';
+        statusMessage.textContent = chrome.i18n.getMessage('save_error');
     } finally {
         fields.disabled = false;
     }

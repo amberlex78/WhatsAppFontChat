@@ -1,6 +1,6 @@
 # <img src="icons/icon-32.png" width="32" height="32" alt=""> WhatsApp Web Message Font Size
 
-**English** · [Українська](README.uk.md)
+🇬🇧 **English** · 🇺🇦 [Українська](README.uk.md)
 
 [Version v1.0.0](docs/CHANGELOG.md)
 
@@ -34,6 +34,8 @@ I just wanted the text in my chats to be a little bigger. WhatsApp Web has been 
 ## Adjust the text
 
 Click the **Aa** icon from Chrome's **Extensions** menu. Choose your settings and click **Save settings**. Open WhatsApp Web tabs update immediately, and your choices are saved in your Chrome profile.
+
+The popup follows the Chrome interface language. It uses Ukrainian when Chrome is set to Ukrainian and English for all other languages.
 
 ## Privacy
 
