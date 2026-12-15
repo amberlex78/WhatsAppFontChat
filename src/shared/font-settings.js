@@ -1,7 +1,7 @@
 const fontSettingsKey = 'fontSettings';
 const fontSizePresets = [12, 14, 16, 18];
 const lineHeightPresets = [1.2, 1.35, 1.45, 1.6, 1.8];
-const defaultFontSettings = { size: 16, weight: 500, lineHeight: 1.45 };
+const defaultFontSettings = { size: 16, weight: 400, lineHeight: 1.45 };
 
 function nearestPreset(value, presets, fallback) {
     if (!Number.isFinite(value)) return fallback;
