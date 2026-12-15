@@ -2,11 +2,27 @@
 
 **English** · [Українська](README.uk.md)
 
-**Version v1.0.0** · `Manifest V3`
+[Version v1.0.0](CHANGELOG.md)
 
-A small Chrome extension for adjusting message text in WhatsApp Web without zooming the whole page. I built it for myself because I wanted larger text in chats and couldn't find a setting for it in the web app.
+[![CI](https://github.com/amberlex78/WhatsAppFontChat/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/amberlex78/WhatsAppFontChat/actions/workflows/ci.yml)
+[![License](https://img.shields.io/badge/license-Apache_2.0-blue)](LICENSE)
+![Manifest V3](https://img.shields.io/badge/Manifest-V3-555)
+
+Adjust **font size**, **font weight**, and **line height** for messages and media captions in WhatsApp Web without zooming the whole page.
 
 ![The extension popup with controls for font size, font weight, and line height](docs/popup.png)
+
+## Why I built this extension
+
+I just wanted the text in my chats to be a little bigger. WhatsApp Web has been around for years, so I figured there had to be a setting for that. I looked for it, couldn't find it, and built this Chrome extension for myself.
+
+## What you can adjust
+
+| Setting | Options | Default |
+| --- | --- | --- |
+| Font size | 12, 14, 16, or 18 px | 16 px |
+| Font weight | Thin (100) to Black (900), in steps of 100 | Medium (500) |
+| Line height | 1.2, 1.35, 1.45, 1.6, or 1.8 | 1.45 |
 
 ## Install in Chrome
 
@@ -17,20 +33,20 @@ A small Chrome extension for adjusting message text in WhatsApp Web without zoom
 
 ## Adjust the text
 
-Open the **Aa** icon from Chrome's **Extensions** menu. Choose your settings and click **Save settings**. Open WhatsApp Web tabs update immediately, and your choices are saved in your Chrome profile.
+Click the **Aa** icon from Chrome's **Extensions** menu. Choose your settings and click **Save settings**. Open WhatsApp Web tabs update immediately, and your choices are saved in your Chrome profile.
 
-| Setting | Options | Default |
-| --- | --- | --- |
-| Font size | 12, 14, 16, or 18 px | 16 px |
-| Font weight | Thin (100) to Black (900), in steps of 100 | Medium (500) |
-| Line height | 1.2, 1.35, 1.45, 1.6, or 1.8 | 1.45 |
+## Privacy
 
-The settings apply to chat messages and supported media captions.
+The extension runs only on `web.whatsapp.com`. It saves three preferences in your Chrome profile and never reads your messages. [Privacy details](PRIVACY.md)
 
-## Privacy and maintenance
+## Development
 
-The extension runs only on `web.whatsapp.com` and stores your preferences locally in Chrome. It sends no data.
+Load the repository folder directly in Chrome. To check the stylesheet against sample messages, open [tests/message-font.html](tests/message-font.html) in Chrome. The page displays **PASS** when all checks succeed.
 
-If a WhatsApp Web update changes the message markup, the selectors in [content.css](content.css) may need updating. To check them against local examples, open [tests/message-font.html](tests/message-font.html) in Chrome. The page displays **PASS** when the checks succeed.
+[Contributing](CONTRIBUTING.md) · [Changelog](CHANGELOG.md) · [Security](SECURITY.md)
 
-This is an unofficial, personal project.
+## License
+
+[Apache License 2.0](LICENSE)
+
+This is an unofficial personal project.

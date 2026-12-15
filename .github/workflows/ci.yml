@@ -1,0 +1,38 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Check JavaScript
+        run: |
+          for file in *.js; do
+            node --check "$file"
+          done
+      - name: Check manifest and referenced files
+        run: |
+          jq -e '.manifest_version == 3 and (.version | type == "string")' manifest.json
+          jq -r '.icons[], .action.default_icon[], .action.default_popup, .content_scripts[] | if type == "object" then .css[], .js[] else . end' manifest.json |
+            while read -r file; do
+              test -s "$file" || exit 1
+            done
+      - name: Check message styles in Chrome
+        run: |
+          google-chrome-stable --headless --dump-dom "file://$PWD/tests/message-font.html" > "$RUNNER_TEMP/result.html"
+          grep -F '<pre id="result">PASS</pre>' "$RUNNER_TEMP/result.html"
