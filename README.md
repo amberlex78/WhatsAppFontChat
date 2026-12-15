@@ -2,7 +2,7 @@
 
 **English** · [Українська](README.uk.md)
 
-[Version v1.0.0](CHANGELOG.md)
+[Version v1.0.0](docs/CHANGELOG.md)
 
 [![CI](https://github.com/amberlex78/WhatsAppFontChat/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/amberlex78/WhatsAppFontChat/actions/workflows/ci.yml)
 [![License](https://img.shields.io/badge/license-Apache_2.0-blue)](LICENSE)
@@ -37,13 +37,13 @@ Click the **Aa** icon from Chrome's **Extensions** menu. Choose your settings an
 
 ## Privacy
 
-The extension runs only on `web.whatsapp.com`. It saves three preferences in your Chrome profile and never reads your messages. [Privacy details](PRIVACY.md)
+The extension runs only on `web.whatsapp.com`. It saves three preferences in your Chrome profile and never reads your messages. [Privacy details](docs/PRIVACY.md)
 
 ## Development
 
 Load the repository folder directly in Chrome. To check the stylesheet against sample messages, open [tests/message-font.html](tests/message-font.html) in Chrome. The page displays **PASS** when all checks succeed.
 
-[Contributing](CONTRIBUTING.md) · [Changelog](CHANGELOG.md) · [Security](SECURITY.md)
+[Contributing](.github/CONTRIBUTING.md) · [Changelog](docs/CHANGELOG.md) · [Security](.github/SECURITY.md)
 
 ## License
 

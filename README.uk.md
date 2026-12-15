@@ -2,7 +2,7 @@
 
 [English](README.md) · **Українська**
 
-[Версія v1.0.0](CHANGELOG.md)
+[Версія v1.0.0](docs/CHANGELOG.md)
 
 [![CI](https://github.com/amberlex78/WhatsAppFontChat/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/amberlex78/WhatsAppFontChat/actions/workflows/ci.yml)
 [![License](https://img.shields.io/badge/license-Apache_2.0-blue)](LICENSE)
@@ -37,13 +37,13 @@
 
 ## Приватність
 
-Розширення працює лише на `web.whatsapp.com`. Воно зберігає три налаштування у профілі Chrome й не читає вміст повідомлень. [Докладніше про приватність](PRIVACY.md)
+Розширення працює лише на `web.whatsapp.com`. Воно зберігає три налаштування у профілі Chrome й не читає вміст повідомлень. [Докладніше про приватність](docs/PRIVACY.md)
 
 ## Розробка
 
 Розширення можна завантажити в Chrome прямо з папки репозиторію. Щоб перевірити стилі на прикладах повідомлень, відкрий [tests/message-font.html](tests/message-font.html) у Chrome. Якщо всі перевірки пройдуть, сторінка покаже **PASS**.
 
-[Як долучитися](CONTRIBUTING.md) · [Історія змін](CHANGELOG.md) · [Безпека](SECURITY.md)
+[Як долучитися](.github/CONTRIBUTING.md) · [Історія змін](docs/CHANGELOG.md) · [Безпека](.github/SECURITY.md)
 
 ## Ліцензія
 
