@@ -7,17 +7,13 @@ Install in Chrome / Google Chrome:
 4. Click Load unpacked and select this folder (the folder containing manifest.json).
 5. Reload the WhatsApp Web tab/app window.
 
-To change the size, edit content.js:
-  const FONT_SIZE = '18px';
-  const LINE_HEIGHT = '1.45';
+To change the size, edit the font-size and line-height values in content.css.
+Then reload the extension in chrome://extensions and reload WhatsApp Web.
 
-After editing content.js:
-1. Open chrome://extensions.
-2. Click the extension's Reload button.
-3. Reload WhatsApp Web.
+The extension runs only on https://web.whatsapp.com/ and styles message text
+and media captions using DOM selectors. If WhatsApp changes its markup, the
+selectors in content.css may need updating.
 
-The extension runs only on https://web.whatsapp.com/ and does not require
-additional Chrome permissions. It uses DOM selectors from the DevTools snippet
-that was confirmed to work in the current WhatsApp Web session. WhatsApp can
-change its markup in future updates; if that happens, the selectors may need
-updating.
+To check the stylesheet locally, open tests/message-font.html in Chrome.
+The page reports whether message text, dynamically added messages, and
+surrounding chat controls receive the expected styles.

@@ -1,0 +1,13 @@
+/* Message containers have used both of these forms in WhatsApp Web. */
+:is([data-testid="msg-container"], [data-testid^="conv-msg-"] .focusable-list-item)
+  :is(
+    [data-testid~="selectable-text"],
+    .selectable-text.copyable-text,
+    [data-testid~="image-caption"],
+    [data-testid~="video-caption"],
+    [data-testid~="document-caption"],
+    [data-testid~="album-caption"]
+  ) {
+    font-size: 16px !important;
+    line-height: 1.45 !important;
+}

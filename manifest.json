@@ -5,9 +5,12 @@
   "description": "Adjusts message text size in WhatsApp Web only.",
   "content_scripts": [
     {
-      "matches": ["https://web.whatsapp.com/*"],
-      "js": ["content.js"],
-      "run_at": "document_idle"
+      "matches": [
+        "https://web.whatsapp.com/*"
+      ],
+      "css": [
+        "content.css"
+      ]
     }
   ]
 }

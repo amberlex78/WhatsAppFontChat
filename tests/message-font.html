@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Message font style test</title>
+<style>
+  body { font-size: 13px; line-height: 18px; }
+  [data-testid="author"], [data-testid="msg-time"] { font-size: 11px; }
+</style>
+<link rel="stylesheet" href="../content.css">
+
+<div data-testid="msg-container" id="chat-message">
+  <span id="author" data-testid="author">Test sender</span>
+  <span id="message" data-testid="selectable-text">Hello <strong id="bold">there</strong></span>
+  <span id="time" data-testid="msg-time">10:30</span>
+</div>
+<div data-testid="conv-msg-2">
+  <div class="focusable-list-item">
+    <span id="older-message" class="selectable-text copyable-text">Earlier message</span>
+  </div>
+</div>
+<div data-testid="msg-container">
+  <span id="caption" data-testid="image-caption">A photo caption</span>
+</div>
+<div id="composer" class="selectable-text copyable-text" contenteditable="true">Draft</div>
+<pre id="result">Running checks</pre>
+
+<script>
+  window.addEventListener('load', () => {
+    const result = document.getElementById('result');
+    const failures = [];
+
+    function checkStyles(id, fontSize, lineHeight) {
+      const style = getComputedStyle(document.getElementById(id));
+      if (style.fontSize !== fontSize || style.lineHeight !== lineHeight) {
+        failures.push(id + ': expected ' + [fontSize, lineHeight].join(' / ')
+          + ', got ' + [style.fontSize, style.lineHeight].join(' / '));
+      }
+    }
+
+    checkStyles('message', '16px', '23.2px');
+    checkStyles('bold', '16px', '23.2px');
+    checkStyles('older-message', '16px', '23.2px');
+    checkStyles('caption', '16px', '23.2px');
+    checkStyles('author', '11px', '18px');
+    checkStyles('time', '11px', '18px');
+    checkStyles('composer', '13px', '18px');
+
+    document.getElementById('chat-message').insertAdjacentHTML('afterend',
+      '<div data-testid="msg-container">'
+        + '<span id="new-message" data-testid="selectable-text">New message</span>'
+        + '</div>');
+    checkStyles('new-message', '16px', '23.2px');
+
+    const message = document.getElementById('message');
+    message.setAttribute('style', 'font-size: 14px; line-height: 20px');
+    checkStyles('message', '16px', '23.2px');
+    message.removeAttribute('style');
+    checkStyles('message', '16px', '23.2px');
+
+    result.textContent = failures.length ? failures.join('\n') : 'PASS';
+  });
+</script>
