@@ -9,5 +9,6 @@
     [data-testid~="album-caption"]
   ) {
     font-size: 16px !important;
+    font-weight: 500 !important;
     line-height: 1.45 !important;
 }

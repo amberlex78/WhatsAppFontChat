@@ -1,6 +1,6 @@
 # WhatsApp Web Message Font Size
 
-A small Chrome extension that makes WhatsApp Web messages easier to read without zooming the whole page. It sets message text and supported media captions to **16 px** with a **1.45 line height**.
+A small Chrome extension that makes WhatsApp Web messages easier to read without zooming the whole page. It sets message text and supported media captions to **16 px** with a **500 font weight** and **1.45 line height**.
 
 I built this because I wanted larger text in my chats. I expected to find a message font size setting in WhatsApp Web, so when I couldn't find one, I made this extension for myself.
 
@@ -12,16 +12,17 @@ I built this because I wanted larger text in my chats. I expected to find a mess
 4. Select the extracted folder that contains `manifest.json`.
 5. Refresh [WhatsApp Web](https://web.whatsapp.com/).
 
-## Change the font size
+## Customize the message text
 
-Edit the values in [content.css](content.css). For example, use these values for larger text.
+Edit the values in [content.css](content.css). For example, use these values for larger, semibold text.
 
 ```css
 font-size: 18px !important;
+font-weight: 600 !important;
 line-height: 1.45 !important;
 ```
 
-Click **Reload** on the extension card in `chrome://extensions`, then refresh WhatsApp Web. The size is currently configured in the stylesheet.
+Click **Reload** on the extension card in `chrome://extensions`, then refresh WhatsApp Web. Font size, weight, and line height are configured in the stylesheet.
 
 ## How it works
 

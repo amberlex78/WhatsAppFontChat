@@ -29,33 +29,34 @@
     const result = document.getElementById('result');
     const failures = [];
 
-    function checkStyles(id, fontSize, lineHeight) {
+    function checkStyles(id, fontSize, lineHeight, fontWeight) {
       const style = getComputedStyle(document.getElementById(id));
-      if (style.fontSize !== fontSize || style.lineHeight !== lineHeight) {
-        failures.push(id + ': expected ' + [fontSize, lineHeight].join(' / ')
-          + ', got ' + [style.fontSize, style.lineHeight].join(' / '));
+      if (style.fontSize !== fontSize || style.lineHeight !== lineHeight
+          || style.fontWeight !== fontWeight) {
+        failures.push(id + ': expected ' + [fontSize, lineHeight, fontWeight].join(' / ')
+          + ', got ' + [style.fontSize, style.lineHeight, style.fontWeight].join(' / '));
       }
     }
 
-    checkStyles('message', '16px', '23.2px');
-    checkStyles('bold', '16px', '23.2px');
-    checkStyles('older-message', '16px', '23.2px');
-    checkStyles('caption', '16px', '23.2px');
-    checkStyles('author', '11px', '18px');
-    checkStyles('time', '11px', '18px');
-    checkStyles('composer', '13px', '18px');
+    checkStyles('message', '16px', '23.2px', '500');
+    checkStyles('bold', '16px', '23.2px', '700');
+    checkStyles('older-message', '16px', '23.2px', '500');
+    checkStyles('caption', '16px', '23.2px', '500');
+    checkStyles('author', '11px', '18px', '400');
+    checkStyles('time', '11px', '18px', '400');
+    checkStyles('composer', '13px', '18px', '400');
 
     document.getElementById('chat-message').insertAdjacentHTML('afterend',
       '<div data-testid="msg-container">'
         + '<span id="new-message" data-testid="selectable-text">New message</span>'
         + '</div>');
-    checkStyles('new-message', '16px', '23.2px');
+    checkStyles('new-message', '16px', '23.2px', '500');
 
     const message = document.getElementById('message');
-    message.setAttribute('style', 'font-size: 14px; line-height: 20px');
-    checkStyles('message', '16px', '23.2px');
+    message.setAttribute('style', 'font-size: 14px; line-height: 20px; font-weight: 400');
+    checkStyles('message', '16px', '23.2px', '500');
     message.removeAttribute('style');
-    checkStyles('message', '16px', '23.2px');
+    checkStyles('message', '16px', '23.2px', '500');
 
     result.textContent = failures.length ? failures.join('\n') : 'PASS';
   });
