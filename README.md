@@ -15,8 +15,10 @@ I built this because I wanted larger text in my chats. I expected to find a mess
 ## Customize the message text
 
 1. Click the extension in Chrome's toolbar or open it from the **Extensions** menu.
-2. Set the font size in pixels, font weight, and line height.
+2. Choose a font size (12, 14, 16, or 18 px), font weight, and line height (1.2, 1.35, 1.45, 1.6, or 1.8).
 3. Click **Save settings**. Open WhatsApp Web chats update immediately, and the settings are kept in this Chrome profile.
+
+Previously saved custom sizes and line heights use the closest preset.
 
 ## How it works
 

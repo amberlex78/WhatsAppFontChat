@@ -5,6 +5,13 @@ const weightInput = document.querySelector('#font-weight');
 const lineHeightInput = document.querySelector('#line-height');
 const statusMessage = document.querySelector('#status');
 
+for (const size of fontSizePresets) {
+    sizeInput.add(new Option(size, size));
+}
+for (const lineHeight of lineHeightPresets) {
+    lineHeightInput.add(new Option(lineHeight, lineHeight));
+}
+
 async function loadSettings() {
     try {
         const stored = await chrome.storage.local.get(fontSettingsKey);
@@ -25,9 +32,9 @@ form.addEventListener('input', () => {
 form.addEventListener('submit', async (event) => {
     event.preventDefault();
     const settings = {
-        size: sizeInput.valueAsNumber,
+        size: Number(sizeInput.value),
         weight: Number(weightInput.value),
-        lineHeight: lineHeightInput.valueAsNumber,
+        lineHeight: Number(lineHeightInput.value),
     };
 
     fields.disabled = true;
