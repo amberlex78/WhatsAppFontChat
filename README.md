@@ -1,4 +1,8 @@
-# WhatsApp Web Message Font Size
+# <img src="icons/icon-32.png" width="32" height="32" alt=""> WhatsApp Web Message Font Size
+
+**English** · [Українська](README.uk.md)
+
+**Version v1.0.0** · `Manifest V3`
 
 A small Chrome extension for adjusting message text in WhatsApp Web without zooming the whole page. I built it for myself because I wanted larger text in chats and couldn't find a setting for it in the web app.
 
